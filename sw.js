@@ -1,5 +1,5 @@
 
-const CACHE_NAME = 'zma-quran-stage11-v1';
+const CACHE_NAME = 'zma-quran-stage12-v1';
 
 const APP_FILES = [
   './',
