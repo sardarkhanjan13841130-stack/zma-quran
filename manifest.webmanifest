@@ -1,0 +1,28 @@
+{
+  "id": "./",
+  "name": "زما قرآن",
+  "short_name": "زما قرآن",
+  "description": "د قرآن کریم آفلاین لوستلو او د آیتونو لټون",
+  "lang": "ps",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8f5ed",
+  "theme_color": "#102b24",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
